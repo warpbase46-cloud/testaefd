@@ -1,0 +1,32 @@
+<html>
+ <head>
+  <title> XI-E </title>
+ </head>
+ <body>
+  <h3>This is my first webpage </h3>
+  <b> DRMC </b> <br>
+  <u> ICT </u> <br>
+  <i> Bangladesh </i> <br>
+  <table border = "1">
+    <tr>
+     <th> Sl. no.</th>
+     <th> Name </th>
+     <th> College No. </th>
+    </tr>
+    <tr>
+      <td> 01 </td>
+      <td colspan = "2"> 12108 </td>
+    </tr>
+    <tr>
+      <td> 02 </td>
+      <td rowspan = "2"> Azmal <br>
+                         Ahnaf <br></td>
+      <td> 12169 <td>
+    </tr>
+    <tr>
+      <td> 03 </td>
+      <td> 9456 </td>
+    </tr>
+  </table>
+ </body>
+</html>
